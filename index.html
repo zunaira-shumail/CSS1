@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        width: 100px;
+        height: 100px;
+        color: firebrick;
+        background-color: violet;
+        padding-left: 15px;
+        padding-top: 55px;
+        margin-left: 40px;
+        margin-top: 50px;
+        border: 20px solid black;
+      }
+      .container:hover {
+        background-color: brown;
+        cursor: pointer;
+      }
+      .username-input:focus {
+        background-color: bisque;
+        color: blue;
+      }
+      .nexslink:visited {
+        color: darkred;
+      }
+      #title::first-letter {
+        color: black;
+        font-size: 25px;
+        font-weight: bold;
+      }
+      #maintext::before {
+        content: "Miss.";
+        color: blue;
+      }
+      #maintext::after {
+        content: "2006";
+        color: blueviolet;
+      }
+      #poem::first-line {
+        color: brown;
+        font-weight: bold;
+        font-style: oblique;
+      }
+      .word{
+        color:blue;
+      }
+
+    </style>
+  </head>
+  <body>
+    <h1 id="maintext">ZUNAIRA-SHUMAIL</h1>
+    <h1>BOX Pseudo classes and elements</h1>
+    <input type="text" name="username" id="username" class="username-input" />
+    <a href="https://nexskill.com/" target="_blank" class="nexslink"
+      >NEXSKILL</a
+    >
+    <p id="title">
+      YOU ARE MY HUNNY <span class="word">BUNNY</span> SUGARPLUM<span class="word"> BUNNY BUNNY</span>
+    </p>
+    <p id="poem">I'M YOUR PUMPKIN PUMPKIN HELLO HUNNY BUNNY</p>
+    <div class="container">Zunaira-shumail</div>
+  </body>
+</html>
